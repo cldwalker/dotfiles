@@ -7,10 +7,12 @@ theme:
 setupVersion: 3
 statusLine:
   preset: custom
+  showHookStatus: false
   rightSegments:
     - session_name
     - usage
     - token_total
+    - status
     - context_pct
 emojiAutocomplete: false
 update:
