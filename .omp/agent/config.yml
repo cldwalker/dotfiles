@@ -17,3 +17,5 @@ statusLine:
 emojiAutocomplete: false
 update:
   auto: false
+dev:
+  autoqaConsent: denied

@@ -29,7 +29,7 @@ end
 
 # ~/.claude and ~/.omp/agent hold live state (sessions, history, dbs) — symlink individual files instead of the dir
 require 'fileutils'
-['.claude', '.omp/agent', '.omp/agent/extensions'].each do |dir|
+['.claude', '.omp/agent', '.omp/agent/extensions', '.omp/plugins'].each do |dir|
   dest_dir = File.join(home, dir)
   if update && File.directory?(dest_dir)
     # puts "# skip (exists): #{dest_dir}"

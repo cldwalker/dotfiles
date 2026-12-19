@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "plugins": {
+    "babashka@babashka": [
+      {
+        "scope": "user",
+        "installPath": "/Users/me/.omp/plugins/cache/plugins/babashka___babashka___0.0.0",
+        "version": "0.0.0",
+        "installedAt": "2026-12-18T20:08:34.570Z",
+        "lastUpdated": "2026-12-18T20:08:34.570Z"
+      }
+    ]
+  }
+}
